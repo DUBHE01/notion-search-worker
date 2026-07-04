@@ -1,0 +1,22 @@
+{
+	"url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+	"platform": null,
+	"purpose": "comment_validation",
+	"learningGoal": null,
+	"learnerContext": null,
+	"includeMetadata": null,
+	"includeTranscript": null,
+	"includeComments": null,
+	"includeDanmaku": null,
+	"transcriptOptions": null,
+	"commentOptions": {
+		"mode": "mixed",
+		"limit": 20,
+		"includeReplies": null,
+		"keywords": null,
+		"riskKeywords": null
+	},
+	"danmakuOptions": null,
+	"outputMode": null,
+	"maxOutputCharacters": null
+}

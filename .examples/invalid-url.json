@@ -1,0 +1,16 @@
+{
+	"url": "https://example.com/article",
+	"platform": null,
+	"purpose": "quick_check",
+	"learningGoal": null,
+	"learnerContext": null,
+	"includeMetadata": null,
+	"includeTranscript": null,
+	"includeComments": null,
+	"includeDanmaku": null,
+	"transcriptOptions": null,
+	"commentOptions": null,
+	"danmakuOptions": null,
+	"outputMode": null,
+	"maxOutputCharacters": null
+}
